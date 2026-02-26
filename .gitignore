@@ -1,0 +1,5 @@
+CmakePreset.json
+CMakePresets.json
+CMakeUserPresets.json
+vcpkg-configuration.json
+build/
